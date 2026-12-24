@@ -47,5 +47,7 @@ jobs:
         with:
           channel: stable
           flutter-version: 3.38.9
+      # Formatting depends on the installed lint rules.
+      - run: flutter pub get
       - run: dart format --output none --set-exit-if-changed lib test example
       - run: flutter test --tags golden
