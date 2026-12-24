@@ -30,7 +30,7 @@ Shimmer(
 
 The child is really built and laid out while loading, so give it placeholder data of about the right length. If that is not possible, see [`ShimmerHint.replace`](#adjusting-the-result).
 
-Requires Flutter 3.38 or later.
+Requires Flutter 3.38.1 or later.
 
 ## Examples
 
@@ -470,7 +470,7 @@ Measured on an Apple M4 MacBook Air with Flutter 3.41.9 in profile mode. Phones 
 
 ## Compatibility
 
-- Flutter 3.38 or later, on every platform Flutter supports. The package has no platform code.
+- Flutter 3.38.1 or later, on every platform Flutter supports. The package has no platform code.
 - Tested automatically on macOS and in Chrome with Flutter 3.38.9, 3.41.9 and 3.50.4.
 - Works with Flutter's built-in Material and Cupertino libraries, and with the separate `material_ui` and `cupertino_ui` packages.
 - The example app was also run on an iPhone simulator, an Android emulator and the web, including WebAssembly.

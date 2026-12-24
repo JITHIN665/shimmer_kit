@@ -18,7 +18,7 @@ jobs:
       matrix:
         flutter:
           # Keep the first one equal to the lowest version in pubspec.yaml.
-          - { name: lowest, channel: stable, version: 3.38.0 }
+          - { name: lowest, channel: stable, version: 3.38.1 }
           - { name: stable, channel: stable, version: "" }
           - { name: beta, channel: beta, version: "" }
     steps:
