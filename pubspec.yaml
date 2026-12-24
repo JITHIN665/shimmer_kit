@@ -18,8 +18,6 @@ screenshots:
     path: screenshots/styles.png
   - description: A list, a grid and a nested layout in dark mode.
     path: screenshots/dark.png
-# Remove only for an approved release.
-publish_to: none
 
 environment:
   sdk: ^3.10.0
