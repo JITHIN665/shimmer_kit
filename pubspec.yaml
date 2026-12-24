@@ -2,7 +2,7 @@ name: shimmer_kit
 description: >-
   Turns your real widgets into an animated shimmer skeleton while loading. Synchronized, customizable,
   accessible, and free of design-system dependencies.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/JITHIN665/shimmer_kit
 issue_tracker: https://github.com/JITHIN665/shimmer_kit/issues
 topics:

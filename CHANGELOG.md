@@ -1,3 +1,8 @@
+## 0.1.1
+
+- Added the MIT license. The package can now be used under BSD 3-Clause or MIT, at your choice.
+- No code changes.
+
 ## 0.1.0
 
 First release.
