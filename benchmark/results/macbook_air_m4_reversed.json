@@ -1,0 +1,469 @@
+{
+ "env": "ENV os=macos size=1600.0x1200.0 dpr=2.0 hz=60.0 profile=true",
+ "res": [
+  {
+   "sc": "hidden_tab",
+   "kind": "kit",
+   "cpu": 0.0,
+   "rss": [
+    126,
+    126
+   ],
+   "gpu": 0,
+   "r": [
+    "n=0",
+    "ui=none",
+    "raster=none"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "hidden_tab",
+   "kind": "skeletonizer",
+   "cpu": 7.9,
+   "rss": [
+    133,
+    133
+   ],
+   "gpu": 0,
+   "r": [
+    "n=114",
+    "ui=447/544/579",
+    "raster=405/631/689"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "hidden_tab",
+   "kind": "shimmer",
+   "cpu": 8.9,
+   "rss": [
+    137,
+    138
+   ],
+   "gpu": 0,
+   "r": [
+    "n=113",
+    "ui=280/400/460",
+    "raster=421/632/720"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "hidden_tab",
+   "kind": "static",
+   "cpu": 0.0,
+   "rss": [
+    134,
+    134
+   ],
+   "gpu": 0,
+   "r": [
+    "n=0",
+    "ui=none",
+    "raster=none"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "offscreen",
+   "kind": "kit",
+   "cpu": 0.0,
+   "rss": [
+    136,
+    137
+   ],
+   "gpu": 0,
+   "r": [
+    "n=0",
+    "ui=none",
+    "raster=none"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "offscreen",
+   "kind": "skeletonizer",
+   "cpu": 17.4,
+   "rss": [
+    138,
+    142
+   ],
+   "gpu": 0,
+   "r": [
+    "n=113",
+    "ui=1571/3334/4043",
+    "raster=206/565/732"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "offscreen",
+   "kind": "shimmer",
+   "cpu": 16.8,
+   "rss": [
+    145,
+    149
+   ],
+   "gpu": 0,
+   "r": [
+    "n=112",
+    "ui=2051/2786/3473",
+    "raster=413/806/897"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "offscreen",
+   "kind": "static",
+   "cpu": 0.5,
+   "rss": [
+    146,
+    146
+   ],
+   "gpu": 0,
+   "r": [
+    "n=0",
+    "ui=none",
+    "raster=none"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "list_whole",
+   "kind": "kit_sliver",
+   "cpu": 15.8,
+   "rss": [
+    149,
+    145
+   ],
+   "gpu": 0,
+   "r": [
+    "n=113",
+    "ui=915/1677/1969",
+    "raster=807/1052/1213"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "list_whole",
+   "kind": "kit",
+   "cpu": 15.2,
+   "rss": [
+    147,
+    149
+   ],
+   "gpu": 0,
+   "r": [
+    "n=119",
+    "ui=984/1841/2239",
+    "raster=755/1148/1456"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "list_whole",
+   "kind": "skeletonizer",
+   "cpu": 11.0,
+   "rss": [
+    144,
+    149
+   ],
+   "gpu": 0,
+   "r": [
+    "n=113",
+    "ui=660/1100/1210",
+    "raster=721/979/1048"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "list_whole",
+   "kind": "shimmer",
+   "cpu": 11.6,
+   "rss": [
+    145,
+    149
+   ],
+   "gpu": 11,
+   "r": [
+    "n=116",
+    "ui=521/986/1150",
+    "raster=853/1186/1307"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "list_items",
+   "kind": "kit",
+   "cpu": 14.2,
+   "rss": [
+    145,
+    149
+   ],
+   "gpu": 0,
+   "r": [
+    "n=113",
+    "ui=898/1553/2113",
+    "raster=916/1478/1802"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "list_items",
+   "kind": "skeletonizer",
+   "cpu": 15.2,
+   "rss": [
+    146,
+    147
+   ],
+   "gpu": 0,
+   "r": [
+    "n=114",
+    "ui=1033/1597/1940",
+    "raster=876/1150/1333"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "list_items",
+   "kind": "shimmer",
+   "cpu": 19.5,
+   "rss": [
+    148,
+    147
+   ],
+   "gpu": 17,
+   "r": [
+    "n=118",
+    "ui=781/1289/1616",
+    "raster=2205/2635/3129"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "list_items",
+   "kind": "static",
+   "cpu": 11.6,
+   "rss": [
+    148,
+    147
+   ],
+   "gpu": 0,
+   "r": [
+    "n=116",
+    "ui=448/901/1068",
+    "raster=768/1025/1271"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "100cards_100",
+   "kind": "kit_wave",
+   "cpu": 20.0,
+   "rss": [
+    150,
+    157
+   ],
+   "gpu": 0,
+   "r": [
+    "n=116",
+    "ui=1038/2147/2590",
+    "raster=1731/2172/2533"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "100cards_100",
+   "kind": "kit",
+   "cpu": 21.0,
+   "rss": [
+    150,
+    157
+   ],
+   "gpu": 0,
+   "r": [
+    "n=111",
+    "ui=1003/2071/2664",
+    "raster=1778/2225/2658"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "100cards_100",
+   "kind": "skeletonizer",
+   "cpu": 18.9,
+   "rss": [
+    154,
+    154
+   ],
+   "gpu": 0,
+   "r": [
+    "n=110",
+    "ui=1273/2637/3075",
+    "raster=1332/1626/2005"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "100cards_100",
+   "kind": "shimmer",
+   "cpu": 36.8,
+   "rss": [
+    160,
+    164
+   ],
+   "gpu": 76,
+   "r": [
+    "n=119",
+    "ui=690/771/960",
+    "raster=11062/12434/13070"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "100cards_100",
+   "kind": "static",
+   "cpu": 7.9,
+   "rss": [
+    168,
+    160
+   ],
+   "gpu": 0,
+   "r": [
+    "n=118",
+    "ui=137/176/210",
+    "raster=558/744/817"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "100cards_1",
+   "kind": "kit",
+   "cpu": 17.9,
+   "rss": [
+    166,
+    165
+   ],
+   "gpu": 0,
+   "r": [
+    "n=111",
+    "ui=808/1254/1738",
+    "raster=1627/2238/3182"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "100cards_1",
+   "kind": "skeletonizer",
+   "cpu": 18.9,
+   "rss": [
+    154,
+    161
+   ],
+   "gpu": 0,
+   "r": [
+    "n=112",
+    "ui=1468/2129/2501",
+    "raster=1140/1771/1865"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "100cards_1",
+   "kind": "shimmer",
+   "cpu": 14.2,
+   "rss": [
+    155,
+    165
+   ],
+   "gpu": 11,
+   "r": [
+    "n=112",
+    "ui=897/1221/1278",
+    "raster=1170/1723/1934"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "100cards_1",
+   "kind": "static",
+   "cpu": 6.8,
+   "rss": [
+    157,
+    158
+   ],
+   "gpu": 0,
+   "r": [
+    "n=119",
+    "ui=119/161/178",
+    "raster=505/702/794"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "10cards_1",
+   "kind": "kit",
+   "cpu": 8.9,
+   "rss": [
+    159,
+    161
+   ],
+   "gpu": 0,
+   "r": [
+    "n=115",
+    "ui=309/384/446",
+    "raster=697/928/1074"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "10cards_1",
+   "kind": "skeletonizer",
+   "cpu": 8.9,
+   "rss": [
+    162,
+    167
+   ],
+   "gpu": 0,
+   "r": [
+    "n=120",
+    "ui=361/505/553",
+    "raster=668/923/1037"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "10cards_1",
+   "kind": "shimmer",
+   "cpu": 10.0,
+   "rss": [
+    168,
+    157
+   ],
+   "gpu": 0,
+   "r": [
+    "n=115",
+    "ui=365/434/453",
+    "raster=949/1199/1274"
+   ],
+   "valid": true
+  },
+  {
+   "sc": "10cards_1",
+   "kind": "static",
+   "cpu": 7.4,
+   "rss": [
+    158,
+    158
+   ],
+   "gpu": 0,
+   "r": [
+    "n=119",
+    "ui=108/163/202",
+    "raster=548/813/1084"
+   ],
+   "valid": true
+  }
+ ]
+}

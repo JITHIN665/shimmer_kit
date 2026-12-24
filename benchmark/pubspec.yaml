@@ -1,0 +1,24 @@
+name: shimmer_benchmark
+description: Compares shimmer_kit with other packages. Not published.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shimmer: 3.0.0
+  shimmer_kit:
+    path: ..
+  skeletonizer: 3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Flutter ${{ matrix.flutter.name }}
+    runs-on: ubuntu-latest
+    continue-on-error: ${{ matrix.flutter.channel == 'beta' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        flutter:
+          # Keep the first one equal to the lowest version in pubspec.yaml.
+          - { name: lowest, channel: stable, version: 3.38.0 }
+          - { name: stable, channel: stable, version: "" }
+          - { name: beta, channel: beta, version: "" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: ${{ matrix.flutter.channel }}
+          flutter-version: ${{ matrix.flutter.version }}
+      - run: flutter pub get
+      - run: dart analyze --fatal-infos lib
+      # The tests and example use Flutter's own Material library, which newer
+      # versions mark as deprecated. Its replacement needs a newer Flutter.
+      - run: flutter analyze --no-fatal-infos
+      - run: flutter test --exclude-tags golden
+      - run: flutter test --exclude-tags golden --platform chrome
+      - run: flutter test
+        working-directory: example
+
+  # Text and curves are drawn slightly differently on each system, so the
+  # reference images are compared on the one that made them.
+  golden:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.38.9
+      - run: dart format --output none --set-exit-if-changed lib test example
+      - run: flutter test --tags golden

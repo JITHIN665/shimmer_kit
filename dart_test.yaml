@@ -1,0 +1,3 @@
+tags:
+  # Reference images. Skip with: flutter test --exclude-tags golden
+  golden:

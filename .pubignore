@@ -1,0 +1,14 @@
+# This replaces .gitignore for publishing, so it repeats those entries.
+.dart_tool/
+build/
+.idea/
+*.iml
+.DS_Store
+pubspec.lock
+
+# For working on the package, not for using it.
+/.github/
+/benchmark/
+/doc/images/
+/flutter.create
+/test/golden/
